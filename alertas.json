@@ -1,8 +1,17 @@
 {
   "version": 3,
-  "actualizado": "2026-12-16T07:16:55+00:00",
+  "actualizado": "2026-12-17T07:16:36+00:00",
   "fuente": "AESAN - Red de alerta alimentaria (https://www.aesan.gob.es/es/alertas)",
   "alertas": [
+    {
+      "id": "2026_90",
+      "ref": "ES2026/747",
+      "titulo": "Alerta por presencia de semillas de Abrus precatorius en paté procedente de España",
+      "fecha": "2026-12-16",
+      "motivo": "Otros",
+      "gravedad": "baja",
+      "url": "https://www.aesan.gob.es/alertas/2026_90"
+    },
     {
       "id": "2026_89",
       "ref": "ES2026/716",
@@ -191,15 +200,6 @@
       "motivo": "Alérgenos",
       "gravedad": "baja",
       "url": "https://www.aesan.gob.es/alertas/2026_65"
-    },
-    {
-      "id": "2026_50",
-      "ref": "ES2026/370",
-      "titulo": "Alerta por presencia de sildenafilo y tadalafilo en complemento alimenticio procedente de Turquía",
-      "fecha": "2026-06-19",
-      "motivo": "Otros",
-      "gravedad": "baja",
-      "url": "https://www.aesan.gob.es/alertas/2026_50"
     }
   ],
   "revisadas": [
@@ -224,6 +224,7 @@
     "2026_86",
     "2026_87",
     "2026_88",
-    "2026_89"
+    "2026_89",
+    "2026_90"
   ]
 }
