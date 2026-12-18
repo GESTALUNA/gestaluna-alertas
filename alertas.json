@@ -1,8 +1,17 @@
 {
   "version": 3,
-  "actualizado": "2026-12-17T07:16:36+00:00",
+  "actualizado": "2026-12-18T12:52:35+00:00",
   "fuente": "AESAN - Red de alerta alimentaria (https://www.aesan.gob.es/es/alertas)",
   "alertas": [
+    {
+      "id": "2026_91",
+      "ref": "ES2026/747",
+      "titulo": "Alerta por sospecha de semillas de Abrus precatorius, altamente tóxicas, en pollo 5 pimientas procedente de España",
+      "fecha": "2026-12-18",
+      "motivo": "Otros",
+      "gravedad": "baja",
+      "url": "https://www.aesan.gob.es/alertas/2026_91"
+    },
     {
       "id": "2026_90",
       "ref": "ES2026/747",
@@ -225,6 +234,7 @@
     "2026_87",
     "2026_88",
     "2026_89",
-    "2026_90"
+    "2026_90",
+    "2026_91"
   ]
 }
