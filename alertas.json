@@ -1,8 +1,26 @@
 {
   "version": 3,
-  "actualizado": "2026-12-18T12:52:35+00:00",
+  "actualizado": "2026-12-19T12:18:08+00:00",
   "fuente": "AESAN - Red de alerta alimentaria (https://www.aesan.gob.es/es/alertas)",
   "alertas": [
+    {
+      "id": "2026_94_amp",
+      "ref": "ES2026/747",
+      "titulo": "Ampliación de información sobre la alerta por presencia de semillas de Abrus precatorius, altamente tóxicas, en pimienta rosa y mezcla de pimientas procedentes de Brasil",
+      "fecha": "2026-12-18",
+      "motivo": "Otros",
+      "gravedad": "baja",
+      "url": "https://www.aesan.gob.es/alertas/2026_94_amp"
+    },
+    {
+      "id": "2026_94",
+      "ref": "ES2026/747",
+      "titulo": "Alerta por presencia de semillas de Abrus precatorius, altamente tóxicas, en pimienta rosa y mezcla de pimientas procedentes de Brasil",
+      "fecha": "2026-12-18",
+      "motivo": "Otros",
+      "gravedad": "baja",
+      "url": "https://www.aesan.gob.es/alertas/2026_94"
+    },
     {
       "id": "2026_91",
       "ref": "ES2026/747",
@@ -235,6 +253,8 @@
     "2026_88",
     "2026_89",
     "2026_90",
-    "2026_91"
+    "2026_91",
+    "2026_94",
+    "2026_94_amp"
   ]
 }
