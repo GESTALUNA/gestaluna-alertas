@@ -1,8 +1,17 @@
 {
   "version": 3,
-  "actualizado": "2026-12-27T13:25:53+00:00",
+  "actualizado": "2026-12-28T16:47:13+00:00",
   "fuente": "AESAN - Red de alerta alimentaria (https://www.aesan.gob.es/es/alertas)",
   "alertas": [
+    {
+      "id": "2026_100",
+      "ref": "ES2026/769",
+      "titulo": "Alerta por presencia de sildenafilo y tadalafilo en complemento alimenticio procedente de Colombia",
+      "fecha": "2026-12-28",
+      "motivo": "Otros",
+      "gravedad": "baja",
+      "url": "https://www.aesan.gob.es/alertas/2026_100"
+    },
     {
       "id": "2026_97_amp",
       "ref": "ES2026/753",
@@ -305,6 +314,7 @@
     "2026_95",
     "2026_97",
     "2026_96",
-    "2026_97_amp"
+    "2026_97_amp",
+    "2026_100"
   ]
 }
