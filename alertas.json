@@ -1,8 +1,17 @@
 {
   "version": 3,
-  "actualizado": "2026-12-28T16:47:13+00:00",
+  "actualizado": "2026-12-29T15:05:54+00:00",
   "fuente": "AESAN - Red de alerta alimentaria (https://www.aesan.gob.es/es/alertas)",
   "alertas": [
+    {
+      "id": "2026_101",
+      "ref": "ES2026/763",
+      "titulo": "Alerta por posible presencia de semillas de Abrus precatorius en sazonadores que contienen pimienta rosa procedentes de España con materia prima de Brasil",
+      "fecha": "2026-12-29",
+      "motivo": "Otros",
+      "gravedad": "baja",
+      "url": "https://www.aesan.gob.es/alertas/2026_101"
+    },
     {
       "id": "2026_100",
       "ref": "ES2026/769",
@@ -315,6 +324,7 @@
     "2026_97",
     "2026_96",
     "2026_97_amp",
-    "2026_100"
+    "2026_100",
+    "2026_101"
   ]
 }
